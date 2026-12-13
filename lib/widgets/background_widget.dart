@@ -9,8 +9,8 @@ class BackgroundWidget extends StatelessWidget {
     return Container(
       decoration: const BoxDecoration(
         gradient: LinearGradient(
-          begin: .topLeft,
-          end: .bottomRight,
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
           colors: [Color(0xffC57BFF), Colors.white],
         ),
       ),
